@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Train Ticket Booking</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #0d47a1;
+      margin-bottom: 30px;
+    }
+
+    .table-container {
+      overflow-x: auto;
+      max-width: 1000px;
+      margin: 0 auto 40px;
+      border-radius: 10px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.1);
+      background-color: #fff;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th {
+      background-color: #1565c0;
+      color: #fff;
+      padding: 15px;
+      text-align: left;
+    }
+
+    td {
+      padding: 15px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    .form-container {
+      max-width: 600px;
+      margin: auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      transition: border 0.3s;
+    }
+
+    input:focus, select:focus {
+      border-color: #1565c0;
+      outline: none;
+    }
+
+    input[type="submit"] {
+      background-color: #0d47a1;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #0b3c8a;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Train Ticket Booking</h1>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Train</th>
+          <th>Departure</th>
+          <th>Arrival</th>
+          <th>Class</th>
+          <th>Seats</th>
+          <th>Price (₹)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>GURUVAAYUR</td>
+          <td>Madurai 06:30 AM</td>
+          <td>Chennai 07:45 AM</td>
+          <td>Economy</td>
+          <td>20</td>
+          <td>3000</td>
+        </tr>
+        <tr>
+          <td>PANDIAN</td>
+          <td>Madurai 11:00 AM</td>
+          <td>Delhi 02:30 PM</td>
+          <td>Business</td>
+          <td>15</td>
+          <td>7500</td>
+        </tr>
+        <tr>
+          <td>VAIGAI EXPRESS</td>
+          <td>Madurai 03:00 PM</td>
+          <td>Mumbai 05:30 PM</td>
+          <td>Economy</td>
+          <td>25</td>
+          <td>4500</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="form-container">
+    <form action="b1.html">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="Train">Select Flight:</label>
+      <select id="Train" name="Train" required>
+        <option value="">--Choose a TRAIN--</option>
+        <option>GURUVAAYUR</option>
+        <option>PANDIYAN EXPRESS</option>
+        <option>VAIGAI EXPRESS</option>
+      </select>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="journey_date">Date of Journey:</label>
+      <input type="date" id="journey_date" name="journey_date" required>
+
+      <input type="submit" value="Book TRAIN">
+    </form>
+  </div>
+
+</body>
+</html>

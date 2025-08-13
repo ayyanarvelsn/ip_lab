@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShopEase</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body onload="getLocation()">
+
+  <h1>ShopEase - Online Shopping</h1>
+
+  <!-- Product Listing -->
+  <section>
+    <h2>Products</h2>
+    <div class="product" draggable="true" ondragstart="drag(event)" id="item1">
+      <img src="product1.jpg" alt="Product 1" width="100"><br>
+      <video width="200" controls>
+        <source src="product1.mp4" type="video/mp4">
+      </video>
+      <p>Product 1</p>
+    </div>
+  </section>
+
+  <!-- Shopping Cart -->
+  <section>
+    <h2>Your Cart</h2>
+    <div id="cart" ondrop="drop(event)" ondragover="allowDrop(event)">
+      <p>Drop items here</p>
+    </div>
+  </section>
+
+  <!-- Store Location Map -->
+  <section>
+    <h2>Store Map</h2>
+    <img src="storemap.jpg" alt="Map" usemap="#shopmap" width="300">
+    <map name="shopmap">
+      <area shape="rect" coords="34,44,270,350" href="#" alt="Electronics">
+    </map>
+  </section>
+
+  <!-- Geolocation -->
+  <section>
+    <h2>Your Location</h2>
+    <p id="location">Fetching your location...</p>
+  </section>
+
+  <!-- Purchase Form -->
+  <section>
+    <h2>Purchase Now</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required><br>
+      <input type="number" placeholder="Quantity" min="1"><br>
+      <input type="range" min="1" max="5"><br>
+      <input type="date"><br>
+      <button type="submit">Buy Now</button>
+    </form>
+  </section>
+
+</body>
+</html>
